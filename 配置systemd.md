@@ -2,7 +2,7 @@
 
 1. 在[release页](https://github.com/wolf-joe/ts-dns/releases)下载`ts-dns`的软件包并解压，如
    ```shell
-   version="0.12.0"
+   version="0.14.0"
    wget "https://github.com/wolf-joe/ts-dns/releases/download/v${version}/ts-dns_${version}_Linux_x86_64.tar.gz"
    mkdir "ts-dns/"
    tar xzvf "ts-dns_${version}_Linux_x86_64.tar.gz" -C"ts-dns/"
