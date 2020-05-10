@@ -1,4 +1,7 @@
-经测试，在向DNSPOD公共DNS（`119.29.29.29`）发送解析请求时，如请求中携带DNS COOKIE信息，则大概率会出现`i/o timeout`或`connection refused`等错误。所以在`ts-dns`支持禁用DNS COOKIE之前，不建议将`119.29.29.29`设为`ts-dns`的上游DNS服务器。
+UPDATE：`v0.14.0`之后的`ts-dns`可以将`no_cookie`选项设置为`true`来禁用EDNS COOKIE。设置后`ts-dns`可以正常从`119.29.29.29`获取DNS响应。
+
+---
+经测试，在向DNSPOD公共DNS（`119.29.29.29`）发送解析请求时，如请求中携带EDNS COOKIE信息，则大概率会出现`i/o timeout`或`connection refused`等错误。所以在`ts-dns`支持禁用EDNS COOKIE之前，不建议将`119.29.29.29`设为`ts-dns`的上游DNS服务器。
 测试过程如下：
 ```shell
 ➜  ~ dig @119.29.29.29 ip.cn                
