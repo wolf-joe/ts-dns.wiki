@@ -1,11 +1,9 @@
 * 代码重构
   * 解耦配置类
+  * 解耦CNIP+GFWLIST
   * 配置类功能抽象化
 * DEBUG日志
   * 增加记录点
-  * 全局请求ID
 * bug&feature
+  * 域名大小写缓存
   * DoH域名解析
-* 后续主要工作
-  * 解耦CNIP+GFWLIST模式
-  * WEB API
